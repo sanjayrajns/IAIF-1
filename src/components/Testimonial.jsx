@@ -3,11 +3,11 @@ import { TESTIMONIAL } from "@/lib/constants";
 
 export default function Testimonial() {
   return (
-    <section className="bg-card py-24 border-y border-hairline overflow-hidden">
+    <section className="bg-card py-14 md:py-24 border-y border-hairline overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Portrait Image */}
-          <div className="lg:col-span-5 relative aspect-square w-full max-w-md mx-auto lg:max-w-none border border-hairline bg-ivory">
+          <div className="lg:col-span-5 relative aspect-[4/3] lg:aspect-square w-full max-w-md mx-auto lg:max-w-none border border-hairline bg-ivory">
             <Image
               src={TESTIMONIAL.image}
               alt="Portrait of an Indian engineering student smiling confidently"
@@ -27,7 +27,7 @@ export default function Testimonial() {
             </span>
 
             {/* Quote Text */}
-            <blockquote className="font-serif text-3xl md:text-4xl text-navy font-light leading-relaxed tracking-tight">
+            <blockquote className="font-serif text-2xl md:text-3xl lg:text-4xl text-navy font-light leading-relaxed tracking-tight">
               &ldquo;{TESTIMONIAL.quote}&rdquo;
             </blockquote>
 

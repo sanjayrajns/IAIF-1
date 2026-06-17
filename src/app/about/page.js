@@ -1,5 +1,6 @@
 import SectionReveal from "@/components/SectionReveal";
 import ValueCard from "@/components/ValueCard";
+import TimelineScroll from "@/components/TimelineScroll";
 import { CORE_VALUES, MISSION, VISION, SITE } from "@/lib/constants";
 
 export const metadata = {
@@ -8,7 +9,7 @@ export const metadata = {
 };
 
 export default function AboutPage() {
-  // Timeline placeholder data since content doc is silent on specific milestones
+  // Timeline data
   const timelineMilestones = [
     { year: "Phase 1", title: "Inception & Expert Mobilization", desc: "Formed a collective of distinguished professionals from premier global institutions (government, academia, MNCs) to address the industry-academia gap in Bharat." },
     { year: "Phase 2", title: "Low-Friction Guest Lectures", desc: "Launched expert lecture series focusing on corporate ethics and emerging technologies to establish institutional trust." },
@@ -26,7 +27,7 @@ export default function AboutPage() {
   return (
     <div className="pt-24 space-y-0">
       {/* Page Header */}
-      <section className="bg-card py-20 border-b border-hairline overflow-hidden">
+      <section className="bg-card py-16 md:py-20 border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
@@ -43,7 +44,7 @@ export default function AboutPage() {
       </section>
 
       {/* Mission & Vision Split Layout (Asymmetric 55/45) */}
-      <section id="mission" className="py-32 bg-ivory border-b border-hairline overflow-hidden">
+      <section id="mission" className="py-16 md:py-32 bg-ivory border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
             {/* Mission (55%) */}
@@ -85,7 +86,7 @@ export default function AboutPage() {
       </section>
 
       {/* Core Values: The IAIF Code */}
-      <section id="values" className="py-32 bg-card border-b border-hairline overflow-hidden">
+      <section id="values" className="py-16 md:py-32 bg-card border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-16">
           <div className="text-center max-w-xl mx-auto space-y-4">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
@@ -114,7 +115,7 @@ export default function AboutPage() {
       </section>
 
       {/* Horizontal Scroll Timeline for Org History */}
-      <section className="py-32 bg-ivory border-b border-hairline overflow-hidden">
+      <section className="py-16 md:py-32 bg-ivory border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-12">
           <div>
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
@@ -125,38 +126,17 @@ export default function AboutPage() {
             </h2>
           </div>
 
-          {/* Timeline Scroll Snapper */}
-          <div className="flex overflow-x-auto snap-x snap-mandatory gap-6 pb-6 scrollbar-none -mx-6 px-6 lg:mx-0 lg:px-0">
-            {timelineMilestones.map((milestone, idx) => (
-              <div
-                key={idx}
-                className="flex-shrink-0 w-[280px] md:w-[340px] snap-start bg-card border border-hairline p-8 flex flex-col justify-between"
-              >
-                <div>
-                  <span className="font-serif text-4xl font-bold text-gold tracking-tight block border-b border-hairline pb-2">
-                    {milestone.year}
-                  </span>
-                  <h3 className="font-serif text-lg font-semibold text-navy mt-4 tracking-tight leading-snug">
-                    {milestone.title}
-                  </h3>
-                  <p className="text-xs font-sans text-ink/70 leading-relaxed font-light mt-2">
-                    {milestone.desc}
-                  </p>
-                </div>
-                <div className="mt-8 text-[10px] font-sans uppercase tracking-widest text-terracotta/40 font-bold">
-                  IAIF Milestone 0{idx + 1}
-                </div>
-              </div>
-            ))}
-          </div>
+          {/* Interactive Timeline Scroll Component */}
+          <TimelineScroll milestones={timelineMilestones} />
+
           <p className="text-xs font-sans text-ink/40 italic">
             * Note: These represent our phased execution timeline as detailed in organizational documentation.
           </p>
         </div>
       </section>
 
-      {/* Leadership Grid (Placeholder with Hover-Reveal Bio) */}
-      <section id="leadership" className="py-32 bg-card overflow-hidden">
+      {/* Leadership Grid (with Hover-Reveal Bio on Desktop, Inline Bio on Mobile) */}
+      <section id="leadership" className="py-16 md:py-32 bg-card overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-16">
           <div className="text-center max-w-xl mx-auto space-y-4">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
@@ -173,15 +153,15 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {leadershipPlaceholder.map((member, idx) => (
               <SectionReveal key={idx} delay={idx * 150}>
-                <div className="group relative bg-ivory border border-hairline overflow-hidden aspect-[4/5]">
+                <div className="group border border-hairline bg-navy text-white relative overflow-hidden flex flex-col md:block md:aspect-[4/5]">
                   {/* Portrait Placeholder Background */}
-                  <div className="absolute inset-0 bg-navy/5 flex items-center justify-center">
+                  <div className="bg-navy/5 flex items-center justify-center aspect-[4/5] md:absolute md:inset-0 md:w-full md:h-full md:aspect-auto">
                     <span className="font-serif text-lg text-navy/40 font-medium">IAIF Mentor</span>
                   </div>
 
-                  {/* Info Overlay (Sits at the bottom and slides up on hover) */}
-                  <div className="absolute inset-x-0 bottom-0 bg-navy text-white p-6 transition-transform duration-300 translate-y-[calc(100%-80px)] group-hover:translate-y-0">
-                    <div className="h-[80px] flex flex-col justify-center border-b border-white/10 pb-4">
+                  {/* Info Overlay (Sits at bottom, inline on mobile, slides up on desktop hover) */}
+                  <div className="p-6 bg-navy relative z-10 md:absolute md:inset-x-0 md:bottom-0 md:transition-transform md:duration-300 md:translate-y-[calc(100%-80px)] md:group-hover:translate-y-0 flex flex-col justify-between flex-grow">
+                    <div className="border-b border-white/10 pb-4 flex flex-col justify-center min-h-[56px] md:h-[56px]">
                       <h3 className="font-serif text-lg font-semibold text-white tracking-tight">
                         {member.name}
                       </h3>
@@ -189,8 +169,8 @@ export default function AboutPage() {
                         {member.role}
                       </p>
                     </div>
-                    {/* Bio revealed on hover */}
-                    <div className="pt-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">
+                    {/* Bio revealed on hover (desktop) or always visible (mobile) */}
+                    <div className="pt-4 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300 md:delay-100">
                       <p className="text-xs font-sans text-ivory/70 leading-relaxed font-light">
                         {member.bio}
                       </p>

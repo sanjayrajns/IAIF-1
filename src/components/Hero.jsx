@@ -4,7 +4,7 @@ import { SITE } from "@/lib/constants";
 
 export default function Hero() {
   return (
-    <section className="relative w-full min-h-[90vh] lg:min-h-screen flex items-center bg-navy overflow-hidden">
+    <section className="relative w-full min-h-[92vh] lg:min-h-screen flex items-center bg-navy overflow-hidden">
       {/* Background Image with Muted Navy Overlay */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -21,7 +21,7 @@ export default function Hero() {
       </div>
 
       {/* Content Container */}
-      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 w-full pt-32 pb-20">
+      <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 w-full pt-24 md:pt-32 pb-16 md:pb-20">
         <div className="max-w-3xl space-y-8 animate-fade-up">
           {/* Tagline / Category Tag */}
           <span className="inline-block text-xs font-sans uppercase tracking-[0.2em] text-gold font-bold bg-white/5 border border-gold/20 px-3.5 py-1.5 backdrop-blur-sm">
@@ -29,12 +29,12 @@ export default function Hero() {
           </span>
 
           {/* Headline */}
-          <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-medium text-white tracking-tight leading-[1.05]">
+          <h1 className="font-serif text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-medium text-white tracking-tight leading-[1.05]">
             Bridging Industry <span className="italic font-normal font-serif text-gold">&amp;</span> Academia
           </h1>
 
           {/* Subheading */}
-          <p className="font-sans text-lg md:text-xl text-ivory/80 leading-relaxed max-w-2xl font-light">
+          <p className="font-sans text-base sm:text-lg md:text-xl text-ivory/80 leading-relaxed max-w-2xl font-light">
             {SITE.heroSubline}
           </p>
 
@@ -57,7 +57,7 @@ export default function Hero() {
       </div>
 
       {/* Scroll Down Hint (Decorative) */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 hidden lg:block animate-bounce">
+      <div className="absolute bottom-6 md:bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
         <svg
           className="w-6 h-6 text-ivory/40"
           fill="none"

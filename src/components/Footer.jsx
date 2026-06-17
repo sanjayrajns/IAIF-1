@@ -3,9 +3,9 @@ import { SITE, NAV_ITEMS } from "@/lib/constants";
 
 export default function Footer() {
   return (
-    <footer className="bg-navy text-ivory/80 pt-20 pb-12 border-t border-hairline/20">
+    <footer className="bg-navy text-ivory/80 pt-12 md:pt-20 pb-12 safe-bottom border-t border-hairline/20">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 pb-16 border-b border-hairline/10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 md:gap-12 pb-12 md:pb-16 border-b border-hairline/10">
           {/* Logo & Info */}
           <div className="lg:col-span-2 space-y-6">
             <Link href="/" className="inline-block">

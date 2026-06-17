@@ -21,13 +21,13 @@ export default function GetInvolvedPage() {
   return (
     <div className="pt-24 space-y-0">
       {/* Page Header */}
-      <section className="bg-card py-20 border-b border-hairline overflow-hidden">
+      <section className="bg-card py-12 md:py-20 border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
               Join the Movement
             </span>
-            <h1 className="font-serif text-5xl md:text-6xl font-medium text-navy tracking-tight">
+            <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium text-navy tracking-tight">
               Get Involved
             </h1>
             <p className="text-lg font-sans text-ink/75 leading-relaxed font-light pt-2 max-w-2xl">
@@ -38,7 +38,7 @@ export default function GetInvolvedPage() {
       </section>
 
       {/* 3 Entry Pathways */}
-      <section className="py-24 bg-ivory border-b border-hairline overflow-hidden">
+      <section className="py-14 md:py-24 bg-ivory border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {JOIN_PATHS.map((path, idx) => (
@@ -70,7 +70,7 @@ export default function GetInvolvedPage() {
       </section>
 
       {/* Restrained Donation Module */}
-      <section id="donate" className="py-32 bg-card border-b border-hairline overflow-hidden">
+      <section id="donate" className="py-16 md:py-24 lg:py-32 bg-card border-b border-hairline overflow-hidden">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center space-y-4 mb-12">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
@@ -84,7 +84,7 @@ export default function GetInvolvedPage() {
             </p>
           </div>
 
-          <div className="bg-ivory border border-hairline p-8 md:p-12">
+          <div className="bg-ivory border border-hairline p-5 sm:p-8 md:p-12">
             {formSubmitted ? (
               <div className="text-center py-8 space-y-4">
                 <span className="text-gold text-4xl block">✓</span>
@@ -105,11 +105,11 @@ export default function GetInvolvedPage() {
               <form onSubmit={handleDonateSubmit} className="space-y-8">
                 {/* Frequency selector */}
                 <div className="flex justify-center border-b border-hairline pb-6">
-                  <div className="flex bg-card p-1 border border-hairline rounded-sm">
+                  <div className="flex flex-wrap justify-center bg-card p-1 border border-hairline rounded-sm gap-1">
                     <button
                       type="button"
                       onClick={() => setDonationFrequency("one-time")}
-                      className={`px-6 py-2 text-xs font-sans uppercase tracking-wider font-semibold rounded-sm transition-colors ${
+                      className={`px-4 sm:px-6 py-2.5 text-xs font-sans uppercase tracking-wider font-semibold rounded-sm transition-colors ${
                         donationFrequency === "one-time"
                           ? "bg-navy text-white"
                           : "text-navy/70 hover:text-navy"

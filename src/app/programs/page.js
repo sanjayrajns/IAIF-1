@@ -29,7 +29,7 @@ export default function ProgramsPage() {
         <div className="absolute top-1/2 -translate-y-1/2 -right-40 w-[600px] h-[600px] bg-gold/10 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute -bottom-24 -left-24 w-80 h-80 bg-terracotta/10 rounded-full blur-3xl pointer-events-none" />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-28 w-full">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-20 md:py-28 w-full">
           <div className="max-w-3xl space-y-8 animate-fade-up">
             {/* Eyebrow */}
             <span className="inline-flex items-center gap-3 text-xs font-sans uppercase tracking-[0.2em] text-gold font-bold bg-white/5 border border-gold/20 px-4 py-2 backdrop-blur-sm">
@@ -70,7 +70,7 @@ export default function ProgramsPage() {
       </section>
 
       {/* ── Index Grid ─────────────────────────────────────────────── */}
-      <section className="py-28 bg-ivory overflow-hidden">
+      <section className="py-16 md:py-28 bg-ivory overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
 
           {/* Section label */}
@@ -131,7 +131,7 @@ export default function ProgramsPage() {
       {/* ── Industry Sprints ───────────────────────────────────────── */}
       <section id="industry-sprints" className="bg-card overflow-hidden scroll-mt-24">
         {/* Section intro band */}
-        <div className="border-y border-hairline py-16">
+        <div className="border-y border-hairline py-12 md:py-16">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
               <div className="space-y-3">
@@ -167,7 +167,7 @@ export default function ProgramsPage() {
       {/* ── Academia Modules ──────────────────────────────────────── */}
       <section id="academia-modules" className="bg-ivory overflow-hidden scroll-mt-24">
         {/* Section intro band */}
-        <div className="border-y border-hairline py-16">
+        <div className="border-y border-hairline py-12 md:py-16">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
               <div className="space-y-3">
@@ -201,7 +201,7 @@ export default function ProgramsPage() {
       </section>
 
       {/* ── CTA Band ──────────────────────────────────────────────── */}
-      <section className="bg-navy py-28 overflow-hidden relative">
+      <section className="bg-navy py-16 md:py-28 overflow-hidden relative">
         <div className="absolute inset-0 opacity-[0.04]"
           style={{
             backgroundImage: `radial-gradient(circle, #FBF9F5 1px, transparent 1px)`,
@@ -269,7 +269,7 @@ function ProgramDetailRow({ program, idx, isEven, accentColor }) {
       id={program.id}
       className="border-b border-hairline last:border-b-0 scroll-mt-24"
     >
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-24 md:py-32">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16 md:py-24 lg:py-32">
         <div className={`grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center`}>
 
           {/* Text */}

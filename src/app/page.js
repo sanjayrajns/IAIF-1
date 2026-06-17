@@ -24,7 +24,7 @@ export default function Home() {
       <Hero />
 
       {/* 2. Editorial Intro Statement */}
-      <section className="bg-ivory py-32 border-b border-hairline overflow-hidden">
+      <section className="bg-ivory py-16 md:py-32 border-b border-hairline overflow-hidden">
         <div className="max-w-4xl mx-auto px-6 text-center space-y-8">
           <SectionReveal>
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
@@ -45,31 +45,44 @@ export default function Home() {
       </section>
 
       {/* 3. Impact Stat Band */}
-      <section className="bg-card py-20 border-b border-hairline overflow-hidden">
+      <section className="bg-card py-12 md:py-20 border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 divide-y lg:divide-y-0 lg:divide-x divide-hairline">
-            {IMPACT_STATS.map((stat, idx) => (
-              <div
-                key={stat.label}
-                className={`pt-8 lg:pt-0 ${idx > 0 ? "lg:pl-8" : ""} ${
-                  idx === 1 || idx === 3 ? "pt-8" : ""
-                }`}
-              >
-                <SectionReveal delay={idx * 100}>
-                  <StatCounter
-                    targetValue={stat.value}
-                    suffix={stat.suffix}
-                    label={stat.label}
-                  />
-                </SectionReveal>
-              </div>
-            ))}
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-0">
+            {IMPACT_STATS.map((stat, idx) => {
+              // Custom borders to form a cross-hair grid on mobile, and vertical lines on desktop
+              const mobileBorderClasses = 
+                idx === 0 ? "border-r border-b border-hairline pb-8 pr-4" :
+                idx === 1 ? "border-b border-hairline pb-8 pl-4" :
+                idx === 2 ? "border-r border-hairline pt-8 pr-4" :
+                "pt-8 pl-4";
+
+              const desktopBorderClasses = 
+                idx === 0 ? "lg:border-r lg:border-b-0 lg:pb-0 lg:pr-8 lg:pt-0 lg:pl-0" :
+                idx === 1 ? "lg:border-r lg:border-b-0 lg:pb-0 lg:pl-8 lg:pr-8 lg:pt-0" :
+                idx === 2 ? "lg:border-r lg:border-b-0 lg:pb-0 lg:pl-8 lg:pr-8 lg:pt-0" :
+                "lg:border-0 lg:pb-0 lg:pl-8 lg:pt-0";
+
+              return (
+                <div
+                  key={stat.label}
+                  className={`${mobileBorderClasses} ${desktopBorderClasses}`}
+                >
+                  <SectionReveal delay={idx * 100}>
+                    <StatCounter
+                      targetValue={stat.value}
+                      suffix={stat.suffix}
+                      label={stat.label}
+                    />
+                  </SectionReveal>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
 
       {/* 4. Featured Programs */}
-      <section className="py-32 bg-ivory overflow-hidden">
+      <section className="py-16 md:py-32 bg-ivory overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-16">
           {/* Section Header */}
           <div className="flex flex-col md:flex-row md:items-end justify-between border-b border-hairline pb-8">

@@ -1,10 +1,11 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState, useEffect } from "react";
 import { CAROUSEL_ITEMS } from "@/lib/constants";
 
 export default function ScrollCarousel() {
   const containerRef = useRef(null);
+  const [activeIndex, setActiveIndex] = useState(0);
 
   const scroll = (direction) => {
     if (containerRef.current) {
@@ -16,8 +17,33 @@ export default function ScrollCarousel() {
     }
   };
 
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+
+    let ticking = false;
+    const handleScroll = () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          const scrollLeft = container.scrollLeft;
+          const maxScrollLeft = container.scrollWidth - container.clientWidth;
+          if (maxScrollLeft > 0) {
+            const percentage = scrollLeft / maxScrollLeft;
+            const index = Math.round(percentage * (CAROUSEL_ITEMS.length - 1));
+            setActiveIndex(index);
+          }
+          ticking = false;
+        });
+        ticking = true;
+      }
+    };
+
+    container.addEventListener("scroll", handleScroll, { passive: true });
+    return () => container.removeEventListener("scroll", handleScroll);
+  }, []);
+
   return (
-    <section className="py-24 bg-ivory overflow-hidden">
+    <section className="py-16 md:py-24 bg-ivory overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
@@ -84,6 +110,30 @@ export default function ScrollCarousel() {
                 <span className="font-serif italic text-navy">0{index + 1}</span>
               </div>
             </div>
+          ))}
+        </div>
+
+        {/* Mobile Indicator Dots */}
+        <div className="flex justify-center items-center space-x-2 mt-6 lg:hidden">
+          {CAROUSEL_ITEMS.map((_, idx) => (
+            <button
+              key={idx}
+              onClick={() => {
+                if (containerRef.current) {
+                  const container = containerRef.current;
+                  const maxScrollLeft = container.scrollWidth - container.clientWidth;
+                  const scrollTarget = (idx / (CAROUSEL_ITEMS.length - 1)) * maxScrollLeft;
+                  container.scrollTo({
+                    left: scrollTarget,
+                    behavior: "smooth",
+                  });
+                }
+              }}
+              className={`h-2 rounded-full transition-all duration-300 ${
+                activeIndex === idx ? "w-6 bg-gold" : "w-2 bg-hairline hover:bg-gold/40"
+              }`}
+              aria-label={`Go to slide ${idx + 1}`}
+            />
           ))}
         </div>
       </div>

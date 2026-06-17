@@ -31,7 +31,7 @@ export default function ImpactPage() {
   return (
     <div className="pt-24 space-y-0">
       {/* Page Header */}
-      <section className="bg-card py-20 border-b border-hairline overflow-hidden">
+      <section className="bg-card py-16 md:py-20 border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
@@ -48,7 +48,7 @@ export default function ImpactPage() {
       </section>
 
       {/* Stats Dashboard */}
-      <section className="py-24 bg-ivory border-b border-hairline overflow-hidden">
+      <section className="py-16 md:py-24 bg-ivory border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-12">
           <h2 className="font-serif text-3xl font-medium text-navy tracking-tight text-center">
             Key Indicators
@@ -70,7 +70,7 @@ export default function ImpactPage() {
       </section>
 
       {/* Before / After Module */}
-      <section className="py-32 bg-card border-b border-hairline overflow-hidden">
+      <section className="py-16 md:py-32 bg-card border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-16">
           <div className="text-center max-w-xl mx-auto space-y-4">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
@@ -137,7 +137,7 @@ export default function ImpactPage() {
       </section>
 
       {/* Geographic Reach (Muted styled visualizer) */}
-      <section className="py-32 bg-ivory border-b border-hairline overflow-hidden">
+      <section className="py-16 md:py-32 bg-ivory border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             {/* Left Column Description */}
@@ -191,7 +191,7 @@ export default function ImpactPage() {
       </section>
 
       {/* Challenges & Best Practices Table */}
-      <section id="challenges" className="py-32 bg-card border-b border-hairline overflow-hidden">
+      <section id="challenges" className="py-16 md:py-32 bg-card border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-16">
           <div className="text-center max-w-xl mx-auto space-y-4">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
@@ -210,7 +210,7 @@ export default function ImpactPage() {
       </section>
 
       {/* Core Execution Strategy */}
-      <section id="strategy" className="py-32 bg-ivory border-b border-hairline overflow-hidden">
+      <section id="strategy" className="py-16 md:py-32 bg-ivory border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-16">
           <div className="text-center max-w-xl mx-auto space-y-4">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
@@ -245,7 +245,7 @@ export default function ImpactPage() {
       </section>
 
       {/* Transparency & Annual Downloads */}
-      <section id="transparency" className="py-32 bg-card border-b border-hairline overflow-hidden">
+      <section id="transparency" className="py-16 md:py-32 bg-card border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-16">
           <div className="text-center max-w-xl mx-auto space-y-4">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
@@ -301,7 +301,7 @@ export default function ImpactPage() {
       </section>
 
       {/* FAQ Borderless Accordion */}
-      <section className="py-32 bg-ivory overflow-hidden">
+      <section className="py-16 md:py-32 bg-ivory overflow-hidden">
         <div className="max-w-3xl mx-auto px-6 space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">

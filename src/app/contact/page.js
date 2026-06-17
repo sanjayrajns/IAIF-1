@@ -35,7 +35,7 @@ export default function ContactPage() {
   return (
     <div className="pt-24 space-y-0">
       {/* Page Header */}
-      <section className="bg-card py-20 border-b border-hairline overflow-hidden">
+      <section className="bg-card py-12 md:py-20 border-b border-hairline overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
@@ -52,11 +52,11 @@ export default function ContactPage() {
       </section>
 
       {/* Split Layout Section */}
-      <section className="py-24 bg-ivory overflow-hidden">
+      <section className="py-16 md:py-24 bg-ivory overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             {/* Contact Form Column (7 cols) */}
-            <div className="lg:col-span-7 bg-card border border-hairline p-8 md:p-10">
+            <div className="lg:col-span-7 bg-card border border-hairline p-6 md:p-10">
               {submitted ? (
                 <div className="text-center py-12 space-y-4">
                   <span className="text-gold text-4xl block">✓</span>
@@ -182,7 +182,7 @@ export default function ContactPage() {
             {/* Office Info & Custom Map Column (5 cols) */}
             <div className="lg:col-span-5 space-y-10">
               {/* Office Address */}
-              <div className="bg-card border border-hairline p-8 space-y-6">
+              <div className="bg-card border border-hairline p-6 md:p-8 space-y-6">
                 <h2 className="font-serif text-2xl font-medium text-navy tracking-tight">
                   Headquarters
                 </h2>
@@ -206,7 +206,7 @@ export default function ContactPage() {
               </div>
 
               {/* Custom Desaturated Map Placeholder */}
-              <div className="bg-card border border-hairline p-8 space-y-6 relative overflow-hidden aspect-[4/3] flex flex-col justify-between">
+              <div className="bg-card border border-hairline p-6 md:p-8 space-y-6 relative overflow-hidden aspect-[4/3] flex flex-col justify-between">
                 <div className="absolute inset-0 bg-navy/[0.02] z-0" />
                 <div className="relative z-10">
                   <h3 className="font-serif text-lg font-medium text-navy tracking-tight">

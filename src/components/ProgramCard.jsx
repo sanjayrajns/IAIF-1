@@ -31,7 +31,7 @@ export default function ProgramCard({ id, title, image, summary, category }) {
         )}
 
         {/* Content */}
-        <div className="p-8 space-y-4">
+        <div className="p-5 sm:p-8 space-y-4">
           {/* Category Tag */}
           <span
             className={`inline-block text-[10px] font-sans uppercase tracking-[0.15em] font-bold ${
@@ -54,7 +54,7 @@ export default function ProgramCard({ id, title, image, summary, category }) {
       </div>
 
       {/* Read More Link */}
-      <div className="px-8 pb-8 pt-2">
+      <div className="px-5 sm:px-8 pb-5 sm:pb-8 pt-2">
         <span className="inline-flex items-center text-xs font-sans uppercase tracking-[0.1em] font-semibold text-navy group-hover:text-gold transition-colors">
           Explore Program
           <svg

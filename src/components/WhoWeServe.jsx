@@ -8,7 +8,7 @@ const TABS = [
     key: "students",
     num: "01",
     icon: (
-      <svg viewBox="0 0 32 32" fill="none" className="w-6 h-6">
+      <svg viewBox="0 0 32 32" fill="none" className="w-5 h-5 sm:w-6 sm:h-6">
         <circle cx="16" cy="10" r="5" stroke="currentColor" strokeWidth="1.5" />
         <path d="M6 28c0-5.523 4.477-10 10-10s10 4.477 10 10" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
       </svg>
@@ -18,7 +18,7 @@ const TABS = [
     key: "institutions",
     num: "02",
     icon: (
-      <svg viewBox="0 0 32 32" fill="none" className="w-6 h-6">
+      <svg viewBox="0 0 32 32" fill="none" className="w-5 h-5 sm:w-6 sm:h-6">
         <path d="M16 4L4 12h24L16 4z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
         <rect x="8" y="12" width="16" height="14" stroke="currentColor" strokeWidth="1.5" />
         <rect x="13" y="19" width="6" height="7" stroke="currentColor" strokeWidth="1.2" />
@@ -29,7 +29,7 @@ const TABS = [
     key: "experts",
     num: "03",
     icon: (
-      <svg viewBox="0 0 32 32" fill="none" className="w-6 h-6">
+      <svg viewBox="0 0 32 32" fill="none" className="w-5 h-5 sm:w-6 sm:h-6">
         <circle cx="16" cy="8" r="4" stroke="currentColor" strokeWidth="1.5" />
         <circle cx="6" cy="24" r="3" stroke="currentColor" strokeWidth="1.5" />
         <circle cx="26" cy="24" r="3" stroke="currentColor" strokeWidth="1.5" />
@@ -89,7 +89,7 @@ export default function WhoWeServe() {
 
       {/* ── Section Header ─────────────────────────────────────── */}
       <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
-        <div className="py-24 border-b border-white/10">
+        <div className="py-16 md:py-24 border-b border-white/10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
             <div className="space-y-5">
               <div className="flex items-center gap-4">
@@ -98,7 +98,7 @@ export default function WhoWeServe() {
                   Who We Serve
                 </span>
               </div>
-              <h2 className="font-serif text-5xl md:text-6xl lg:text-7xl font-medium text-ivory tracking-tight leading-[1.0]">
+              <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-medium text-ivory tracking-tight leading-[1.0]">
                 The Stakeholder
                 <br />
                 <span className="italic font-normal text-gold/80">Advantage</span>
@@ -111,14 +111,14 @@ export default function WhoWeServe() {
         </div>
 
         {/* ── Tab Switcher Row ──────────────────────────────────── */}
-        <div className="flex border-b border-white/10">
+        <div className="flex overflow-x-auto whitespace-nowrap scrollbar-none scroll-x-touch border-b border-white/10 -mx-6 px-6 sm:mx-0 sm:px-0 sm:flex-wrap">
           {TABS.map((tab) => {
             const isActive = activeTab === tab.key;
             return (
               <button
                 key={tab.key}
                 onClick={() => handleTabChange(tab.key)}
-                className={`group relative flex-1 flex flex-col sm:flex-row items-center gap-3 px-6 py-6 transition-all duration-400 focus:outline-none text-left ${
+                className={`group relative flex-1 flex-shrink-0 sm:flex-shrink flex flex-col sm:flex-row items-center gap-2.5 sm:gap-3 px-5 py-4 sm:px-6 sm:py-6 transition-all duration-400 focus:outline-none text-left ${
                   isActive
                     ? "bg-white/5"
                     : "hover:bg-white/[0.03]"
@@ -139,14 +139,14 @@ export default function WhoWeServe() {
                 </span>
                 <div>
                   <span
-                    className={`block font-serif text-lg tracking-wide transition-colors duration-400 ${
+                    className={`block font-serif text-sm sm:text-base md:text-lg tracking-wide transition-colors duration-400 ${
                       isActive ? "text-ivory" : "text-white/40 group-hover:text-white/70"
                     }`}
                   >
                     {STAKEHOLDERS[tab.key].title.replace("For ", "")}
                   </span>
                   <span
-                    className={`block text-[10px] font-sans uppercase tracking-widest mt-0.5 transition-colors duration-400 ${
+                    className={`block text-[9px] sm:text-[10px] font-sans uppercase tracking-widest mt-0.5 transition-colors duration-400 ${
                       isActive ? "text-gold/70" : "text-white/25"
                     }`}
                   >
@@ -160,7 +160,7 @@ export default function WhoWeServe() {
       </div>
 
       {/* ── Content Panel ──────────────────────────────────────── */}
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 py-20">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 py-16 md:py-20">
         <div
           className={`transition-all duration-280 transform ${
             isAnimating
@@ -174,20 +174,20 @@ export default function WhoWeServe() {
             <div className="lg:col-span-5 space-y-8">
               {/* Big number stamp */}
               <div className="flex items-center gap-4">
-                <span className="font-serif text-[80px] leading-none text-white/5 select-none font-bold">
+                <span className="font-serif text-[64px] sm:text-[80px] leading-none text-white/5 select-none font-bold">
                   {activeTabMeta?.num}
                 </span>
                 <div className="space-y-1">
-                  <h3 className="font-serif text-3xl md:text-4xl text-ivory tracking-tight leading-snug">
+                  <h3 className="font-serif text-2xl sm:text-3xl md:text-4xl text-ivory tracking-tight leading-snug">
                     {currentStakeholder.title}
                   </h3>
-                  <p className="text-xs font-sans text-gold uppercase tracking-widest font-medium">
+                  <p className="text-[10px] sm:text-xs font-sans text-gold uppercase tracking-widest font-medium">
                     {currentStakeholder.subtitle}
                   </p>
                 </div>
               </div>
 
-              <p className="text-base font-sans text-ivory/65 font-light leading-relaxed border-l-2 border-gold/30 pl-5">
+              <p className="text-sm sm:text-base font-sans text-ivory/65 font-light leading-relaxed border-l-2 border-gold/30 pl-5">
                 {DESCRIPTIONS[activeTab]}
               </p>
 
@@ -235,7 +235,7 @@ export default function WhoWeServe() {
 
       {/* ── Footer Band ────────────────────────────────────────── */}
       <div className="border-t border-white/10 relative z-10">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-8 md:py-10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <p className="text-xs font-sans text-white/35 tracking-wider">
             Structured to empower students, institutions &amp; experts alike.
           </p>

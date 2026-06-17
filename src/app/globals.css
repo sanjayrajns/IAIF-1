@@ -95,3 +95,30 @@ body {
     transform: none !important;
   }
 }
+
+/* ─── Mobile Interaction Polish ─────────────────────── */
+
+/* Remove iOS tap highlight on buttons/links */
+a, button, [role="button"] {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Minimum touch target size (WCAG 2.5.5) */
+button, a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Let horizontal carousels scroll without triggering pull-to-refresh */
+.scroll-x-touch {
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Safe-area padding for iPhone notch/home bar */
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
