@@ -1,6 +1,6 @@
 import SectionReveal from "@/components/SectionReveal";
 import ValueCard from "@/components/ValueCard";
-import TimelineScroll from "@/components/TimelineScroll";
+
 import { CORE_VALUES, MISSION, VISION, SITE } from "@/lib/constants";
 
 export const metadata = {
@@ -9,13 +9,7 @@ export const metadata = {
 };
 
 export default function AboutPage() {
-  // Timeline data
-  const timelineMilestones = [
-    { year: "Phase 1", title: "Inception & Expert Mobilization", desc: "Formed a collective of distinguished professionals from premier global institutions (government, academia, MNCs) to address the industry-academia gap in Bharat." },
-    { year: "Phase 2", title: "Low-Friction Guest Lectures", desc: "Launched expert lecture series focusing on corporate ethics and emerging technologies to establish institutional trust." },
-    { year: "Phase 3", title: "Applied sprints & Workshops", desc: "Introduced intensive Hackathons, Ideathons, and Project-Based Learning modules mapping directly to student portfolios." },
-    { year: "Phase 4", title: "Academic Board Involvement", desc: "Collaborating as industry representatives on Board of Studies to influence autonomous college curriculums." }
-  ];
+
 
   // Leadership placeholder per instructions
   const leadershipPlaceholder = [
@@ -69,7 +63,7 @@ export default function AboutPage() {
                 Our Vision
               </span>
               <h3 className="font-serif text-3xl font-medium text-navy tracking-tight">
-                An Atmanirbhar &amp; Samartha Bharat
+                A Self-Sufficient &amp; Capable Bharat
               </h3>
               <p className="text-sm font-sans text-ink/75 leading-relaxed font-light">
                 {VISION.statement}
@@ -114,33 +108,14 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Horizontal Scroll Timeline for Org History */}
-      <section className="py-16 md:py-32 bg-ivory border-b border-hairline overflow-hidden">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-12">
-          <div>
-            <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
-              Our Journey
-            </span>
-            <h2 className="font-serif text-4xl md:text-5xl font-medium text-navy tracking-tight mt-2">
-              Organizational History
-            </h2>
-          </div>
 
-          {/* Interactive Timeline Scroll Component */}
-          <TimelineScroll milestones={timelineMilestones} />
-
-          <p className="text-xs font-sans text-ink/40 italic">
-            * Note: These represent our phased execution timeline as detailed in organizational documentation.
-          </p>
-        </div>
-      </section>
 
       {/* Leadership Grid (with Hover-Reveal Bio on Desktop, Inline Bio on Mobile) */}
       <section id="leadership" className="py-16 md:py-32 bg-card overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-16">
           <div className="text-center max-w-xl mx-auto space-y-4">
             <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
-              Governing Minds
+              Our Team
             </span>
             <h2 className="font-serif text-4xl md:text-5xl font-medium text-navy tracking-tight">
               Leadership &amp; Advisors

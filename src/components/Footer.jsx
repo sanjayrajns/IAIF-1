@@ -108,8 +108,8 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} Industry-Academia Interaction Foundation. All rights reserved.
           </p>
           <div className="flex space-x-6 mt-4 md:mt-0">
-            <Link href="/impact#transparency" className="hover:text-ivory transition-colors">
-              Governance & Transparency
+            <Link href="/programs" className="hover:text-ivory transition-colors">
+              Our Programs
             </Link>
             <Link href="/about#values" className="hover:text-ivory transition-colors">
               The IAIF Code

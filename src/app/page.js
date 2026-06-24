@@ -11,7 +11,7 @@ import { SITE, IMPACT_STATS, PROGRAMS } from "@/lib/constants";
 // Metadata for SEO
 export const metadata = {
   title: "IAIF — Industry-Academia Interaction Foundation",
-  description: "Bridging the gap between academic curricula and industrial expectations to build an industry-ready and nation-ready student workforce in Bharat.",
+  description: "Bridging Industry and Research Experts with Academia — empowering students for entrepreneurship and research to be industry ready.",
 };
 
 export default function Home() {
@@ -158,10 +158,10 @@ export default function Home() {
 
             {/* Annual Report CTA */}
             <Link
-              href="/impact#transparency"
+              href="/impact"
               className="text-xs font-sans uppercase tracking-[0.1em] text-white hover:text-gold transition-colors font-semibold border-b border-gold pb-1"
             >
-              Download Annual Statement &rarr;
+              View Our Impact &rarr;
             </Link>
           </div>
         </div>

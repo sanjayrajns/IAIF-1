@@ -11,12 +11,8 @@ export default function ImpactPage() {
 
   const faqs = [
     {
-      q: "How are IAIF funds utilized?",
-      a: "Funds are mobilized exclusively for organizing student sprints (hackathons, ideathons), supporting applied research/R&D projects for undergraduates, and preparing open faculty development contents. We maintain strict audited compliance under public trust guidelines."
-    },
-    {
       q: "Who qualifies to join as a Volunteer Expert?",
-      a: "Professionals currently holding distinguished positions in government bodies, academia, or global industries (including MNCs) who are passionate about national growth and volunteering their expertise without self-interest strings attached."
+      a: "Professionals currently holding distinguished positions in government bodies, academia, or global industries (including MNCs) who are passionate about bridging the gap between industry and academia, and volunteering their expertise."
     },
     {
       q: "How do IAIF micro-credentials carry academic weight?",
@@ -24,7 +20,11 @@ export default function ImpactPage() {
     },
     {
       q: "Is IAIF affiliated with any political organization?",
-      a: "No. IAIF is an independent, non-profit public trust focused strictly on technical excellence, professional integrity, and building a capable (Samartha) and self-sufficient (Atmanirbhar) Bharat."
+      a: "No. IAIF is an independent, non-profit public trust focused strictly on technical excellence, professional integrity, and empowering students for entrepreneurship and research."
+    },
+    {
+      q: "How can an institution register with IAIF?",
+      a: "Colleges and universities can register through our Get Involved page. We work with academic institutions to bring industry expertise to campus through lectures, hackathons, project-based learning, and curriculum alignment."
     }
   ];
 
@@ -244,61 +244,7 @@ export default function ImpactPage() {
         </div>
       </section>
 
-      {/* Transparency & Annual Downloads */}
-      <section id="transparency" className="py-16 md:py-32 bg-card border-b border-hairline overflow-hidden">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-16">
-          <div className="text-center max-w-xl mx-auto space-y-4">
-            <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
-              Audited Governance
-            </span>
-            <h2 className="font-serif text-4xl md:text-5xl font-medium text-navy tracking-tight">
-              Governance &amp; Reports
-            </h2>
-            <p className="text-sm font-sans text-ink/60 leading-relaxed font-light">
-              Committed to maximum organizational transparency, professional integrity, and compliance audits.
-            </p>
-          </div>
 
-          {/* Download cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-            {[
-              { title: "Annual Compliance Audit", format: "PDF Statement", status: "Available" },
-              { title: "80G Tax-Exemption Filing", format: "Registration Copy", status: "Available" },
-              { title: "Financial Donor Registry", format: "Donation Ledger", status: "Placeholder" }
-            ].map((report, idx) => (
-              <div
-                key={idx}
-                className="bg-ivory border border-hairline p-8 flex flex-col justify-between hover:border-gold/30 transition-editorial duration-300"
-              >
-                <div>
-                  <span className="text-[9px] font-sans uppercase tracking-widest text-terracotta font-bold">
-                    {report.format}
-                  </span>
-                  <h3 className="font-serif text-lg font-semibold text-navy mt-2 leading-snug">
-                    {report.title}
-                  </h3>
-                </div>
-
-                <div className="mt-8 pt-4 border-t border-hairline flex items-center justify-between">
-                  <span className="text-xs font-sans text-ink/60">{report.status}</span>
-                  {report.status === "Available" ? (
-                    <button
-                      onClick={() => alert(`Downloading ${report.title} copy shortly.`)}
-                      className="text-xs font-sans uppercase tracking-wider text-navy font-semibold hover:text-gold transition-colors"
-                    >
-                      Download &darr;
-                    </button>
-                  ) : (
-                    <span className="text-xs font-sans uppercase tracking-wider text-ink/30 italic">
-                      Pending
-                    </span>
-                  )}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* FAQ Borderless Accordion */}
       <section className="py-16 md:py-32 bg-ivory overflow-hidden">
@@ -308,7 +254,7 @@ export default function ImpactPage() {
               Frequently Asked Questions
             </span>
             <h2 className="font-serif text-4xl md:text-5xl font-medium text-navy tracking-tight">
-              Governance Q&amp;A
+              Common Questions
             </h2>
           </div>
 

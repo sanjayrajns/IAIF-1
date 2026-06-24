@@ -5,7 +5,7 @@ import { PROGRAMS } from "@/lib/constants";
 
 export const metadata = {
   title: "Programs & Initiatives — IAIF",
-  description: "Fostering technical excellence, nationalism, and ethical standards across universities in Bharat.",
+  description: "Fostering technical excellence, entrepreneurship, and ethical standards across universities in Bharat.",
 };
 
 export default function ProgramsPage() {
@@ -251,7 +251,7 @@ function ProgramDetailRow({ program, idx, isEven, accentColor }) {
     lectures: "Inculcating integrity, corporate ethics, and advanced tech competence.",
     curriculum: "Aligning course syllabi to meet contemporary global hiring needs.",
     faculty: "Enabling continuous professional development on Industrial processes.",
-    ethics: "Instilling nationalism and professional honesty in young leaders.",
+    ethics: "Instilling professional integrity and ethical conduct in young leaders.",
     reading: "Collaborating with RBCL and others to support personality and Indian culture reading.",
     club: "Establishing local campus loops to drive Atmanirbhar Bharat projects.",
   }[program.id];

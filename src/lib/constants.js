@@ -6,9 +6,9 @@
 export const SITE = {
   name: "IAIF",
   fullName: "Industry-Academia Interaction Foundation",
-  tagline: "Bridging Industry & Academia for an Atmanirbhar Bharat",
+  tagline: "Bridging Industry and Research Experts with Academia",
   heroSubline:
-    "A collective of distinguished professionals volunteering expertise to build an industry-ready and nation-ready workforce.",
+    "Empowering students for Entrepreneurship and Research — a collective of distinguished professionals volunteering expertise to skill students to be industry ready.",
   editorialQuote:
     "While the world's leading economies thrive on a rigorous interaction between industrial capital and intellectual capital, this synergy is still evolving in Bharat. We are here to bridge that gap.",
   address: {
@@ -49,21 +49,19 @@ export const NAV_ITEMS = [
   {
     label: "Impact",
     href: "/impact",
-    description: "Measurable outcomes and transparency in action",
+    description: "Measurable outcomes and our methodology",
     children: [
       { label: "Key Challenges", href: "/impact#challenges" },
       { label: "Execution Strategy", href: "/impact#strategy" },
-      { label: "Transparency", href: "/impact#transparency" },
     ],
   },
   {
     label: "Get Involved",
     href: "/get-involved",
-    description: "Join as a volunteer, partner, or student",
+    description: "Join as a volunteer expert or partner institution",
     children: [
       { label: "Volunteer Expert", href: "/get-involved#volunteer" },
-      { label: "Partner Institution", href: "/get-involved#partner" },
-      { label: "Student Registration", href: "/get-involved#student" },
+      { label: "Register Institution", href: "/get-involved#partner" },
     ],
   },
   {
@@ -83,9 +81,9 @@ export const MISSION = {
 
 export const VISION = {
   statement:
-    "To facilitate the transformation of Bharat into an Atmanirbhar (Self-Sufficient) and Samartha (Capable) nation by empowering its greatest asset — the student.",
+    "To facilitate the transformation of Bharat into a self-sufficient and capable nation by empowering its greatest asset — the student.",
   subtext:
-    "Fostering a culture of integrity, nationalism, and technical excellence, we aim to transform every student into a socially responsible, industry-ready leader.",
+    "Fostering a culture of integrity, innovation, and technical excellence, we aim to transform every student into a socially responsible, industry-ready leader.",
 };
 
 export const CORE_VALUES = [
@@ -102,9 +100,9 @@ export const CORE_VALUES = [
     icon: "shield",
   },
   {
-    title: "Nationalism",
+    title: "Innovation",
     description:
-      "Our goal is a self-sufficient Bharat that leads the global technological and social landscape. Every activity is viewed through the lens of how it contributes to Bharat's growth.",
+      "Driving entrepreneurship and research excellence to build a self-sufficient nation that leads the global technological and social landscape.",
     icon: "flag",
   },
   {
@@ -184,12 +182,12 @@ export const PROGRAMS = [
   },
   {
     id: "ethics",
-    title: "Nationalism & Ethics Workshops",
+    title: "Ethics & Professional Development",
     image: null,
     summary:
-      "Modules instilling a sense of duty toward the nation and ethical conduct.",
+      "Modules instilling professional integrity and ethical conduct for the global marketplace.",
     description:
-      "Our mentorship emphasizes ethical behaviour and corporate integrity as the foundation of a successful career. Integrated modules that instill a sense of duty toward the nation and a commitment to ethical conduct in the global marketplace.",
+      "Our mentorship emphasizes ethical behaviour and corporate integrity as the foundation of a successful career. Integrated modules that instill a commitment to ethical conduct and professional excellence in the global marketplace.",
     category: "terracotta",
   },
   {
@@ -207,9 +205,9 @@ export const PROGRAMS = [
     title: "IAIF Club",
     image: null,
     summary:
-      "Campus and community clubs contributing towards Atmanirbhar & Shreshtha Bharat.",
+      "Campus clubs in colleges and universities fostering industry-academia collaboration.",
     description:
-      "Form IAIF clubs in university, institute, college, and school campuses & through community centers to help contribute towards Atmanirbhar & Shreshtha Bharat for Atmanirbharata.",
+      "Form IAIF clubs in university, institute, and college campuses & through community centers to drive industry-academia collaboration, entrepreneurship, and applied research.",
     category: "terracotta",
   },
 ];
@@ -358,9 +356,9 @@ export const EXECUTION_STRATEGY = [
       "Leverage digital platforms for global experts while maintaining high-impact, hands-on local workshops for skill-building.",
   },
   {
-    title: "Nation Building",
+    title: "Industry Impact",
     description:
-      "Every activity is tied back to the vision of Samartha Bharat, ensuring students see their career as service to the nation.",
+      "Every activity is tied back to creating measurable outcomes — ensuring students develop entrepreneurial skills and research capabilities.",
   },
 ];
 
@@ -369,22 +367,15 @@ export const JOIN_PATHS = [
     id: "volunteer",
     title: "Join as a Volunteer Expert",
     description:
-      "Are you a professional looking to render your knowledge, experience, and skills for the future generation and towards nation building?",
+      "Are you a professional looking to render your knowledge, experience, and skills for the future generation — bridging the gap between industry and academia?",
     cta: "Volunteer Now",
   },
   {
     id: "partner",
-    title: "Partner as an Institution",
+    title: "Register as an Institution",
     description:
       "Want to bring IAIF's expertise to your campus and leverage it for the benefit of students, researchers, and faculty members?",
-    cta: "Partner With Us",
-  },
-  {
-    id: "student",
-    title: "Student Registration",
-    description:
-      "Ready to become industry-ready and nation-proud, contributing your bit in the journey to Atmanirbhar & Shreshtha Bharat?",
-    cta: "Register Now",
+    cta: "Register Your Institute",
   },
 ];
 
@@ -399,7 +390,7 @@ export const CAROUSEL_ITEMS = [
     tag: "Program",
     title: "IAIF Campus Clubs",
     description:
-      "Establishing IAIF clubs across university campuses and community centers for grassroots impact.",
+      "Establishing IAIF clubs across college and university campuses for industry-academia collaboration.",
   },
   {
     tag: "Collaboration",
