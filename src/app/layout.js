@@ -24,13 +24,13 @@ export const viewport = {
 
 export const metadata = {
   title: "IAIF — Industry-Academia Interaction Foundation",
-  description: "A collective of distinguished professionals volunteering expertise to build an industry-ready and nation-ready workforce in Bharat.",
-  keywords: ["NGO", "Industry Academia", "Atmanirbhar Bharat", "Education", "Volunteer", "Bharat", "India", "Skills Development", "Hackathons", "Ideathons"],
+  description: "Bridging Industry and Research Experts with Academia — a collective of distinguished professionals volunteering expertise to skill students to be industry-ready.",
+  keywords: ["NGO", "Industry Academia", "Education", "Volunteer", "Bharat", "India", "Skills Development", "Research", "Entrepreneurship", "Hackathons", "Ideathons"],
   authors: [{ name: "IAIF" }],
   robots: "index, follow",
   openGraph: {
     title: "IAIF — Industry-Academia Interaction Foundation",
-    description: "Bridging classroom learning with industry expectations to transform Bharat's student asset into capable leaders.",
+    description: "Bridging classroom learning with industry expectations to empower students to be industry-ready capable leaders.",
     type: "website",
     locale: "en_IN",
   },
@@ -45,7 +45,7 @@ export default function RootLayout({ children }) {
     "alternateName": "IAIF",
     "url": "https://iaif.org",
     "logo": "https://iaif.org/images/logo.png",
-    "description": "A collective of distinguished professionals volunteering expertise to build an industry-ready and nation-ready workforce in Bharat.",
+    "description": "Bridging Industry and Research Experts with Academia — a collective of distinguished professionals volunteering expertise to skill students to be industry-ready.",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "House of Hiranandani Hebbal, Kodigehalli Main Road, Devinagar",

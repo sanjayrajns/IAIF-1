@@ -32,7 +32,6 @@ export const NAV_ITEMS = [
     children: [
       { label: "Mission & Vision", href: "/about#mission" },
       { label: "The IAIF Code", href: "/about#values" },
-      { label: "Leadership", href: "/about#leadership" },
     ],
   },
   {
@@ -215,7 +214,7 @@ export const PROGRAMS = [
 export const STAKEHOLDERS = {
   students: {
     title: "For Students",
-    subtitle: "Become industry-ready and nation-proud",
+    subtitle: "Become industry-ready and research-driven",
     benefits: [
       {
         title: "Industry Readiness",

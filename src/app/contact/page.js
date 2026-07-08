@@ -8,7 +8,7 @@ export default function ContactPage() {
     name: "",
     email: "",
     phone: "",
-    role: "Student",
+    role: "Institution",
     message: "",
   });
   const [submitted, setSubmitted] = useState(false);
@@ -21,7 +21,7 @@ export default function ContactPage() {
         name: "",
         email: "",
         phone: "",
-        role: "Student",
+        role: "Institution",
         message: "",
       });
     }
@@ -45,7 +45,7 @@ export default function ContactPage() {
               Contact Us
             </h1>
             <p className="text-lg font-sans text-ink/75 leading-relaxed font-light pt-2 max-w-2xl">
-              Have questions about volunteering, institutional partnership, or registering as a student? Drop us a line, and our Bengaluru team will connect with you.
+              Have questions about volunteering, institutional partnerships, or registering a facility? Drop us a line, and our Bengaluru team will connect with you.
             </p>
           </div>
         </div>
@@ -143,10 +143,10 @@ export default function ContactPage() {
                         onChange={handleChange}
                         className="w-full px-4 py-3 bg-ivory border border-hairline text-ink text-sm font-sans focus:outline-none focus:border-gold transition-colors"
                       >
-                        <option value="Student">Undergraduate / Graduate Student</option>
-                        <option value="Expert">Volunteer Industry Expert</option>
-                        <option value="Institution">Academic Institution Rep</option>
-                        <option value="Partner">Corporate / Funding Partner</option>
+                        <option value="Institution">Academic Institution</option>
+                        <option value="Facility">Industry / Research Facility</option>
+                        <option value="Expert">Volunteer Expert</option>
+                        <option value="Partner">Corporate / CSR Partner</option>
                       </select>
                     </div>
                   </div>

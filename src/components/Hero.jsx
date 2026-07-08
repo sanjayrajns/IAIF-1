@@ -230,10 +230,6 @@ export default function Hero() {
               </span>
               <span className="flex items-center gap-2">
                 <span className="w-1.5 h-1.5 bg-gold/50 rounded-full" />
-                12A &amp; 80G Compliant
-              </span>
-              <span className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 bg-gold/50 rounded-full" />
                 Zero-Profit Initiative
               </span>
               <span className="flex items-center gap-2">

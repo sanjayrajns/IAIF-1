@@ -148,10 +148,6 @@ export default function Home() {
               </span>
               <span className="w-px h-4 bg-white/10 hidden sm:block" />
               <span className="flex items-center gap-2">
-                <span className="w-2 h-2 bg-gold rounded-full" /> 12A &amp; 80G Compliant
-              </span>
-              <span className="w-px h-4 bg-white/10 hidden sm:block" />
-              <span className="flex items-center gap-2">
                 <span className="w-2 h-2 bg-gold rounded-full" /> Zero-Profit Initiative
               </span>
             </div>
