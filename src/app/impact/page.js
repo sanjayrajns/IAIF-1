@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import StatCounter from "@/components/StatCounter";
-import ChallengeTable from "@/components/ChallengeTable";
+import ValueProposition from "@/components/ValueProposition";
 import SectionReveal from "@/components/SectionReveal";
 import { IMPACT_STATS, EXECUTION_STRATEGY } from "@/lib/constants";
 
@@ -190,22 +190,23 @@ export default function ImpactPage() {
         </div>
       </section>
 
-      {/* Challenges & Best Practices Table */}
-      <section id="challenges" className="py-16 md:py-32 bg-card border-b border-hairline overflow-hidden">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 space-y-16">
-          <div className="text-center max-w-xl mx-auto space-y-4">
-            <span className="text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
-              Overcoming Inertia
+      {/* Value Proposition & Stakeholder Advantage */}
+      <section id="value-proposition" className="py-12 md:py-28 bg-ivory/60 border-b border-hairline overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 md:space-y-14">
+          <div className="text-center max-w-2xl mx-auto space-y-3 sm:space-y-4">
+            <span className="text-[11px] sm:text-xs font-sans uppercase tracking-[0.2em] text-terracotta font-bold">
+              Strategic Synergy
             </span>
-            <h2 className="font-serif text-4xl md:text-5xl font-medium text-navy tracking-tight">
-              Challenges &amp; Best Practices
+            <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-medium text-navy tracking-tight leading-tight">
+              The Value Proposition &amp; <br className="hidden sm:inline" />
+              <span className="italic font-normal text-gold">The Stakeholder Advantage</span>
             </h2>
-            <p className="text-sm font-sans text-ink/60 leading-relaxed font-light">
-              How we tackle academic rigidness, resource limitations, and faculty resistance with proven agile solutions.
+            <p className="text-xs sm:text-sm md:text-base font-sans text-ink/75 leading-relaxed font-light px-2 sm:px-0">
+              Structured outcomes and strategic alignment across students, academic institutions, and industry leaders to build a self-reliant Bharat.
             </p>
           </div>
 
-          <ChallengeTable />
+          <ValueProposition />
         </div>
       </section>
 

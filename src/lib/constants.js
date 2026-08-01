@@ -50,7 +50,7 @@ export const NAV_ITEMS = [
     href: "/impact",
     description: "Measurable outcomes and our methodology",
     children: [
-      { label: "Key Challenges", href: "/impact#challenges" },
+      { label: "Value Proposition", href: "/impact#value-proposition" },
       { label: "Execution Strategy", href: "/impact#strategy" },
     ],
   },
@@ -213,80 +213,105 @@ export const PROGRAMS = [
 
 export const STAKEHOLDERS = {
   students: {
-    title: "For Students",
-    subtitle: "Become industry-ready and research-driven",
+    title: "For Undergraduate Students",
+    subtitle: "Acquire high-value skills, ethical grounding, and patriotic purpose",
     benefits: [
       {
         title: "Industry Readiness",
         description:
-          'Gain the specific technical and "soft" skills demanded by top-tier MNCs and government bodies.',
+          'Acquire the "soft" and "hard" skills recruiters look for but textbooks often miss — specifically demanded by top-tier MNCs and Govt bodies.',
       },
       {
         title: "Ethical Foundation",
         description:
-          "Develop a character-driven professional identity based on integrity and national pride.",
+          "Learn the importance of professional integrity and national duty, developing a character-driven identity based on integrity and national pride.",
       },
       {
-        title: "Career Guidance",
+        title: "Patriotic Purpose",
         description:
-          'Direct access to mentors who have "been there and done that" in premier global roles.',
+          "Develop a sense of visible Nationalism by understanding and expressing pride in how your success contributes to the Indian economy, society, and humanity.",
       },
       {
-        title: "Portfolio Building",
+        title: "Career Guidance & Mentorship",
         description:
-          "Gain hands-on experience through real-world problem-statements, projects, and certifications.",
+          'Direct access to mentors who have "been there and done that" in premier global, national, and regional leadership roles.',
+      },
+      {
+        title: "Portfolio Building & Skill Mastery",
+        description:
+          "Gain access to real-world problem statements, projects, and certifications that add co-curricular strength to your CV while mastering latest tools.",
+      },
+      {
+        title: "Enhanced Employability",
+        description:
+          "Build a portfolio of real-world projects that make you stand out to top corporate recruiters.",
       },
     ],
   },
   institutions: {
     title: "For Academic Institutions",
-    subtitle: "Elevate your institution into a hub for innovation",
+    subtitle: "Elevate institution brand, curriculum relevance, and placement records",
     benefits: [
       {
         title: "Curriculum Alignment",
         description:
-          "Support from industry veterans in formulating relevant program and course structures.",
+          "Stay updated with latest industry requirements and tech stacks with support from industry veterans in formulating program structures.",
       },
       {
         title: "Faculty Development",
         description:
-          "Specialized workshops and training courses to bridge the knowledge-practice gap.",
+          "Specialized workshops, training courses, and content for faculty members to bridge the knowledge-practice gap.",
       },
       {
         title: "Enhanced Employability",
         description:
-          "Better placement trajectories for students through direct industry exposure.",
+          "Improve campus placement records and institutional rankings through high-impact industry engagements and direct exposure.",
+      },
+      {
+        title: "Resource Sharing",
+        description:
+          "Access industry best practices and mentorship for more meaningful applied research, development, and innovation.",
+      },
+      {
+        title: "Curriculum Relevance",
+        description:
+          "Align teaching modules with the fast-evolving needs of the industry.",
       },
       {
         title: "Research Opportunities",
         description:
-          "Open doors for collaborative research and consultancy projects with corporate partners.",
+          "Open doors for collaborative research and consultancy projects with corporate partners and experts.",
+      },
+      {
+        title: "Institutional Prestige",
+        description:
+          "Elevate your brand as a recognized hub for innovation and nation-building.",
       },
     ],
   },
   experts: {
     title: "For Industry Experts",
-    subtitle: "Play a tangible role in building a Samartha Bharat",
+    subtitle: "Shape the next generation for a Samartha & Atmanirbhar Bharat",
     benefits: [
       {
         title: "Giving Back",
         description:
-          "A platform to impart hard-earned knowledge and experience to the next generation.",
+          "A platform to impart your hard-earned knowledge and experience to the next generation of Indian talent and young professionals.",
       },
       {
         title: "Fresh Perspectives",
         description:
-          "Access to innovative perspectives of young minds and academic researchers.",
+          "Access fresh, innovative perspectives of young minds and engage resources for exploratory, uncertain tasks quickly and economically.",
       },
       {
         title: "Nation Building",
         description:
-          'Playing a tangible role in creating Atmanirbhar Bharat by shaping the next generation.',
+          "Play a tangible role in creating a Samartha Bharat (Capable Bharat) and Atmanirbhar Bharat (Self-Reliant Bharat) by shaping future workers.",
       },
       {
-        title: "Talent Discovery",
+        title: "Talent Discovery & Scouting",
         description:
-          "Identify and nurture high-potential talent long before the recruitment season.",
+          "Identify, nurture, and mentor high-potential, bright minds long before the formal recruitment season begins.",
       },
     ],
   },
