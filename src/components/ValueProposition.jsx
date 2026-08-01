@@ -39,7 +39,7 @@ const TABS = [
     badge: "Nation Building",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" className="w-5 h-5" stroke="currentColor" strokeWidth="1.5">
-        <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20H2v-2a3 3 0 015.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" strokeLinecap="round" strokeLinejoin="round"/>
       </svg>
     ),
   },
@@ -80,11 +80,11 @@ export default function ValueProposition() {
                 onClick={() => handleTabChange(tab.key)}
                 className={`flex flex-col sm:flex-row items-center justify-center gap-1.5 py-3 px-2 rounded-md transition-all duration-300 text-center ${
                   isActive
-                    ? "bg-navy text-gold shadow-md font-semibold"
+                    ? "bg-[#F3ECE0] text-navy border border-gold shadow-md font-bold"
                     : "text-navy/70 hover:text-navy hover:bg-ivory"
                 }`}
               >
-                <span className={isActive ? "text-gold" : "text-navy/50"}>
+                <span className={isActive ? "text-terracotta font-bold" : "text-navy/50"}>
                   {tab.icon}
                 </span>
                 <span className="text-xs font-sans tracking-tight leading-tight">
@@ -107,13 +107,13 @@ export default function ValueProposition() {
               onClick={() => handleTabChange(tab.key)}
               className={`group relative text-left p-6 transition-all duration-300 border focus:outline-none flex flex-col justify-between ${
                 isActive
-                  ? "bg-navy text-white border-gold shadow-lg shadow-navy/20 scale-[1.01]"
+                  ? "bg-[#F3ECE0] text-navy border-2 border-gold shadow-xl shadow-gold/10 scale-[1.02]"
                   : "bg-card border-hairline hover:border-gold/40 text-navy hover:bg-ivory/50"
               }`}
             >
               {/* Active gold line indicator */}
               <div
-                className={`absolute top-0 left-0 right-0 h-1 transition-all duration-300 ${
+                className={`absolute top-0 left-0 right-0 h-1.5 transition-all duration-300 ${
                   isActive ? "bg-gold opacity-100" : "bg-gold/0 group-hover:bg-gold/40"
                 }`}
               />
@@ -122,14 +122,14 @@ export default function ValueProposition() {
                 <div className="flex items-center justify-between">
                   <span
                     className={`text-xs font-sans font-bold uppercase tracking-widest px-2.5 py-1 rounded-sm ${
-                      isActive ? "bg-gold/20 text-gold" : "bg-navy/5 text-ink/60"
+                      isActive ? "bg-terracotta/15 text-terracotta border border-terracotta/20" : "bg-navy/5 text-ink/60"
                     }`}
                   >
                     {tab.num} &bull; {tab.badge}
                   </span>
                   <span
-                    className={`p-2 rounded-full transition-colors ${
-                      isActive ? "bg-white/10 text-gold" : "bg-navy/5 text-navy/60 group-hover:text-gold"
+                    className={`p-2.5 rounded-full transition-colors ${
+                      isActive ? "bg-navy text-gold shadow-sm" : "bg-navy/5 text-navy/60 group-hover:text-gold"
                     }`}
                   >
                     {tab.icon}
@@ -138,15 +138,15 @@ export default function ValueProposition() {
 
                 <div>
                   <h3
-                    className={`font-serif text-xl md:text-2xl font-medium tracking-tight ${
-                      isActive ? "text-ivory" : "text-navy"
+                    className={`font-serif text-xl md:text-2xl font-bold tracking-tight ${
+                      isActive ? "text-navy" : "text-navy/80"
                     }`}
                   >
                     {tab.label}
                   </h3>
                   <p
                     className={`text-xs font-sans mt-1 leading-relaxed ${
-                      isActive ? "text-ivory/70 font-light" : "text-ink/60 font-light"
+                      isActive ? "text-ink/85 font-normal" : "text-ink/60 font-light"
                     }`}
                   >
                     {STAKEHOLDERS[tab.key]?.subtitle}
@@ -154,16 +154,16 @@ export default function ValueProposition() {
                 </div>
               </div>
 
-              <div className="mt-6 flex items-center justify-between pt-4 border-t border-current/10 text-xs font-sans">
-                <span className={isActive ? "text-gold font-semibold" : "text-ink/50 font-medium"}>
+              <div className="mt-6 flex items-center justify-between pt-4 border-t border-navy/10 text-xs font-sans">
+                <span className={isActive ? "text-terracotta font-bold" : "text-ink/50 font-medium"}>
                   {benefitCount} Strategic Pillar{benefitCount > 1 ? "s" : ""}
                 </span>
                 <span
-                  className={`inline-flex items-center gap-1 font-semibold transition-transform duration-300 ${
-                    isActive ? "text-gold translate-x-1" : "text-terracotta group-hover:translate-x-1"
+                  className={`inline-flex items-center gap-1 font-bold transition-transform duration-300 ${
+                    isActive ? "text-navy translate-x-1" : "text-terracotta group-hover:translate-x-1"
                   }`}
                 >
-                  Explore &rarr;
+                  Selected &rarr;
                 </span>
               </div>
             </button>
